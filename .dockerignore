@@ -1,0 +1,10 @@
+# Exclude everything by default
+*
+
+# Re-include only what the runtime image needs
+!app
+!requirements.txt
+
+# Bytecode inside the re-included directory
+**/__pycache__
+**/*.py[cod]

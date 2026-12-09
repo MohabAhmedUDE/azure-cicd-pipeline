@@ -39,10 +39,10 @@ python -m pytest
 
 ## Status
 
-- **Stage 1: Done** — FastAPI app, endpoints, and tests.
-- **Stage 2: Planned** — Docker.
-- **Stage 3: Planned** — GitHub Actions CI.
-- **Stage 4: Planned** — Local Kubernetes with Minikube or kind.
-- **Stage 5: Planned** — Azure Container Registry (ACR) and Azure Kubernetes Service (AKS).
-- **Stage 6: Planned** — Introduce Terraform, Helm, Trivy, Prometheus, and Grafana one at a time.
-- **Stage 7: Planned** — Portfolio materials, including an architecture diagram and screenshots.
+- **Stage 1: Done** - FastAPI app, endpoints, and tests.
+- **Stage 2: Planned** - Docker.
+- **Stage 3: Planned** - GitHub Actions CI.
+- **Stage 4: Planned** - Local Kubernetes with Minikube or kind.
+- **Stage 5: Planned** - Azure Container Registry (ACR) and Azure Kubernetes Service (AKS).
+- **Stage 6: Planned** - Introduce Terraform, Helm, Trivy, Prometheus, and Grafana one at a time.
+- **Stage 7: Planned** - Portfolio materials, including an architecture diagram and screenshots.
